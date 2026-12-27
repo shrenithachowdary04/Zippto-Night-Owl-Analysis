@@ -20,7 +20,22 @@ This project analyzes food delivery operations with a focus on night-time orders
 - Experiment Analysis
 - Refund Analysis
 - Store Performance
+## Project Deliverables
 
+- Business Questions and Answers (`answers.md`)
+- CFO Memo (`cfo_memo.md`)
+- Google Colab Analysis Notebook
+- Power BI Dashboard (`.pbix`)
+
+## Key Business Objective
+
+Evaluate night-time order demand, customer behaviour,
+delivery performance and contribution profitability.
+
+## Project Status
+
+Analysis and dashboard prepared.
+Some financial metrics are pending final validation.
 ## Dashboard
 Power BI dashboard is included in this repository.
 
